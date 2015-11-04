@@ -20,7 +20,7 @@ VPN
 ```bash
 netstat -rn
 
-# vpn gateway: my ip address in VPN
+# vpn gateway - my ip address in VPN
 # 192.168.1.89 - 192.168.1.87
 # 192.168.1.89 - 192.168.1.86
 
