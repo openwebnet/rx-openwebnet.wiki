@@ -15,3 +15,14 @@ mvn archetype:generate \
 
 https://dl.bintray.com/niqdev/maven/com/github/niqdev/rx-openwebnet/
 ```
+
+VPN
+```bash
+netstat -rn
+
+# vpn gateway: my ip address in VPN
+# 192.168.1.89 - 192.168.1.87
+# 192.168.1.89 - 192.168.1.86
+
+sudo route -n add -host 192.168.1.41 192.168.1.89
+```
