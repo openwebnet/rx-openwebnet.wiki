@@ -10,6 +10,7 @@ mvn archetype:generate \
   -DinteractiveMode=false
 ```
 
+Bintray
 ```
 ./gradlew bintrayUpload
 
@@ -25,4 +26,27 @@ netstat -rn
 # 192.168.1.89 - 192.168.1.86
 
 sudo route -n add -host 192.168.1.41 192.168.1.89
+```
+
+Domotic system test
+```bash
+#client
+echo *1*1*21## | nc 192.168.1.41 20000
+
+#server
+while true; do ((echo "*#*1##";) | nc -l 20000) done
+```
+
+Frame example
+```
+request command
+(turn-on) *1*1*21##
+(turn-off) *1*0*21##
+response command
+(ACK) *#*1##
+
+request status
+(is-on) *#1*21##
+response status
+(off) *1*0*21##*#*1##
 ```
