@@ -37,7 +37,7 @@ echo *1*1*21## | nc 192.168.1.41 20000
 while true; do ((echo "*#*1##";) | nc -l 20000) done
 ```
 
-### Demo
+Demo
 ```
 # run server (from bash)
 while true; do ((echo "*#*1##";) | nc -l 20000) done
