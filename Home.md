@@ -37,6 +37,15 @@ echo *1*1*21## | nc 192.168.1.41 20000
 while true; do ((echo "*#*1##";) | nc -l 20000) done
 ```
 
+### Demo
+```
+# run server (from bash)
+while true; do ((echo "*#*1##";) | nc -l 20000) done
+
+# run client
+./gradlew runOpenWebNetExample
+```
+
 Frame example
 ```
 request command
