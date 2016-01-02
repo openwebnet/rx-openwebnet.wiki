@@ -12,6 +12,7 @@ mvn archetype:generate \
 
 Bintray
 ```
+./gradlew build
 ./gradlew bintrayUpload
 
 https://dl.bintray.com/niqdev/maven/com/github/niqdev/rx-openwebnet/
@@ -35,15 +36,6 @@ echo *1*1*21## | nc 192.168.1.41 20000
 
 #server
 while true; do ((echo "*#*1##";) | nc -l 20000) done
-```
-
-Demo
-```
-# run server (from bash)
-while true; do ((echo "*#*1##";) | nc -l 20000) done
-
-# run client
-./gradlew runOpenWebNetExample
 ```
 
 Frame example
