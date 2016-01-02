@@ -1,15 +1,3 @@
-TODO Notes
-
-```
-gradle init --type java-library
-
-mvn archetype:generate \
-  -DgroupId=com.github.niqdev \
-  -DartifactId=rx-openwebnet \
-  -DarchetypeArtifactId=maven-archetype-quickstart \
-  -DinteractiveMode=false
-```
-
 Bintray
 ```
 ./gradlew build
@@ -50,4 +38,15 @@ request status
 (is-on) *#1*21##
 response status
 (off) *1*0*21##*#*1##
+```
+
+Create project
+```
+gradle init --type java-library
+
+mvn archetype:generate \
+  -DgroupId=com.github.niqdev \
+  -DartifactId=rx-openwebnet \
+  -DarchetypeArtifactId=maven-archetype-quickstart \
+  -DinteractiveMode=false
 ```
