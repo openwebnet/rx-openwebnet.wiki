@@ -18,7 +18,7 @@ sudo route -n add -host 192.168.1.41 192.168.1.89
 ```
 
 Domotic system test
-```bash
+```
 #client
 echo *1*1*21## | nc 192.168.1.41 20000
 
@@ -49,4 +49,16 @@ mvn archetype:generate \
   -DartifactId=rx-openwebnet \
   -DarchetypeArtifactId=maven-archetype-quickstart \
   -DinteractiveMode=false
+```
+
+Create Javadoc pages
+
+http://openwebnet.github.io/rx-openwebnet
+
+```
+mkdir javadoc
+echo gh-pages > javadoc/index.html
+git add .
+git commit -m "initial javadoc subtree commit"
+git subtree push --prefix javadoc origin gh-pages
 ```
