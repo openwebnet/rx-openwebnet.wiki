@@ -61,4 +61,9 @@ echo gh-pages > javadoc/index.html
 git add .
 git commit -m "initial javadoc subtree commit"
 git subtree push --prefix javadoc origin gh-pages
+
+# generate javadoc
+./gradlew copyJavaDoc
+# update javadoc
+git subtree push --prefix javadoc origin gh-pages
 ```
