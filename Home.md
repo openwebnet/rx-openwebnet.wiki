@@ -42,8 +42,10 @@ response status
 
 Create project
 ```
+# gradle
 gradle init --type java-library
 
+# maven
 mvn archetype:generate \
   -DgroupId=com.github.niqdev \
   -DartifactId=rx-openwebnet \
