@@ -1,6 +1,6 @@
 Bintray
 ```
-./gradlew build
+./gradlew clean build
 ./gradlew bintrayUpload
 
 https://dl.bintray.com/niqdev/maven/com/github/niqdev/rx-openwebnet/
@@ -64,6 +64,6 @@ git subtree push --prefix javadoc origin gh-pages
 
 # generate javadoc
 ./gradlew copyJavaDoc
-# update javadoc
+# publish javadoc
 git subtree push --prefix javadoc origin gh-pages
 ```
